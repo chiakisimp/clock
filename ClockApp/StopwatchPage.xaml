@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:components="clr-namespace:ClockApp.Components"
+    x:Class="ClockApp.StopwatchPage"
+    BackgroundColor="#20242B">
+
+    <Grid Padding="20">
+        <VerticalStackLayout
+            VerticalOptions="Center"
+            HorizontalOptions="Center"
+            Spacing="25">
+
+            <components:AnalogClock
+                x:Name="StopwatchClock"
+                IsStopwatch="True"
+                WidthRequest="300"
+                HeightRequest="300"/>
+
+            <Button
+                Text="Вернуться к часам"
+                FontSize="18"
+                BackgroundColor="#3B82F6"
+                TextColor="White"
+                CornerRadius="12"
+                WidthRequest="220"
+                Clicked="OnBackToClockClicked"/>
+
+        </VerticalStackLayout>
+    </Grid>
+</ContentPage>
