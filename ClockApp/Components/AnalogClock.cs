@@ -88,6 +88,22 @@ public class AnalogClock : GraphicsView
 
         base.Invalidate();
     }
+
+    public void StartStopwatch()
+    {
+        if (_isStopwatch && !_stopwatch.IsRunning)
+        {
+            _stopwatch.Start();
+        }
+    }
+
+    public void StopStopwatch()
+    {
+        if (_isStopwatch)
+        {
+            _stopwatch.Stop();
+        }
+    }
 }
 
 public class ClockDrawable : IDrawable

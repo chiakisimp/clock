@@ -18,6 +18,36 @@
                 WidthRequest="300"
                 HeightRequest="300"/>
 
+            <HorizontalStackLayout
+                HorizontalOptions="Center"
+                Spacing="10">   
+
+                <Button
+                    Text="Старт"
+                    BackgroundColor="#22C55E"
+                    TextColor="White"
+                    CornerRadius="10"
+                    WidthRequest="95"
+                    Clicked="OnStartClicked"/>
+
+                <Button
+                    Text="Стоп"
+                    BackgroundColor="#EF4444"
+                    TextColor="White"
+                    CornerRadius="10"
+                    WidthRequest="95"
+                    Clicked="OnStopClicked"/>
+
+                <Button
+                    Text="Сброс"
+                    BackgroundColor="#3B82F6"
+                    TextColor="White"
+                    CornerRadius="10"
+                    WidthRequest="95"
+                    Clicked="OnResetClicked"/>
+
+            </HorizontalStackLayout>
+
             <Button
                 Text="Вернуться к часам"
                 FontSize="18"
